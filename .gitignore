@@ -1,0 +1,58 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Environment ---
+.env
+.env.example.backup
+.venv/
+venv/
+env/
+ENV/
+
+# --- OS-specific files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.iml
+
+# --- Jupyter & Logs ---
+.ipynb_checkpoints/
+*.log
+*.tmp
+*.bak
+
+# --- Streamlit ---
+.streamlit/
+.streamlit/secrets.toml
+
+# --- Data / Output ---
+data/output.csv
+*.csv~
+*.xlsx
+*.json
+*.pkl
+
+# --- Build / Distribution ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Cache ---
+.cache/
+__pypackages__/
+.pytest_cache/
+
+# --- Misc ---
+*.zip
+*.tar
+*.gz
+
+# --- OS-specific temp files ---
+~$*
