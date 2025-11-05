@@ -217,22 +217,3 @@ Then open your browser to:
 
 ## 🧑‍💻 Author
 **Arinjay Jha**  
-
----
-
-## 📦 Download the Full Project
-
-You can download the complete working project (rules + GenAI + Streamlit UI) here:  
-👉 [Download support_query_classifier.zip](sandbox:/mnt/data/support_query_classifier.zip)
-
----
-
-## 🏁 License
-This project is open-source for educational and demonstration purposes.  
-Feel free to reuse or adapt it with attribution.
-
----
-
-### 🌟 Show it off!
-Use this in your **resume or portfolio** to demonstrate:
-> “I built a hybrid AI system that uses deterministic rule logic with a GenAI fallback — a real-world production design pattern used in modern AI systems.”
